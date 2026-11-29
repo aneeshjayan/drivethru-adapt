@@ -1,0 +1,43 @@
+# Front-end methods compared by scripts/eval/frontend_compare.py. Each entry is a `frontend:` override on top of
+# dta/pipeline/config.py DEFAULTS (everything off), so a method here is exactly a deployable pipeline config.
+# Add a method = add an entry. ASR and agent come from --config (default configs/pipeline.yaml).
+
+noise:
+  - name: raw (mic 0)
+    frontend: {}
+  - name: delay-and-sum (4 mic)
+    frontend: {spatial: {type: das}}
+  - name: MVDR, oracle-VAD mask
+    frontend: {spatial: {type: mvdr, mask: oracle_vad}}
+  - name: GEV, DFN mask
+    frontend: {spatial: {type: gev, mask: dfn}}
+  - name: MVDR, DFN mask
+    frontend: {spatial: {type: mvdr, mask: dfn}}
+  - name: DeepFilterNet
+    frontend: {denoise: {type: deepfilternet}}
+  - name: DeepFilterNet + OA 0.2
+    frontend: {denoise: {type: deepfilternet, oa_alpha: 0.2}}
+  - name: DeepFilterNet + OA 0.4
+    frontend: {denoise: {type: deepfilternet, oa_alpha: 0.4}}
+  - name: DeepFilterNet, atten limit 12 dB
+    frontend: {denoise: {type: deepfilternet, atten_lim_db: 12}}
+  - name: Conv-TasNet
+    frontend: {denoise: {type: convtasnet}}
+  - name: Conv-TasNet + OA 0.4
+    frontend: {denoise: {type: convtasnet, oa_alpha: 0.4}}
+  - name: MVDR(DFN mask) -> DFN -> OA 0.4
+    frontend: {spatial: {type: mvdr, mask: dfn}, denoise: {type: deepfilternet, oa_alpha: 0.4}}
+
+echo:
+  - name: raw (mic 0)
+    frontend: {}
+  - name: NLMS (1024 taps)
+    frontend: {aec: {type: nlms, mu: 0.3}}
+  - name: PBFDAF (MDF-style)
+    frontend: {aec: {type: pbfdaf}}
+  - name: PBFDAF + RES
+    frontend: {aec: {type: pbfdaf, res: true}}
+  - name: DeepFilterNet only (no AEC)
+    frontend: {denoise: {type: deepfilternet}}
+  - name: PBFDAF + RES + DFN + OA 0.4
+    frontend: {aec: {type: pbfdaf, res: true}, denoise: {type: deepfilternet, oa_alpha: 0.4}}

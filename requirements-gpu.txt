@@ -1,0 +1,15 @@
+-r requirements.txt
+torch
+transformers>=4.44
+peft>=0.12
+trl>=0.12
+datasets>=2.20
+accelerate>=0.33
+soundfile>=0.12
+kokoro>=0.9
+silero-vad>=5.1
+# vLLM is not installed in this Windows venv. scripts/serve_vllm.sh runs it in WSL2.
+# SGLang is not listed: its kernels no longer include this GPU (compute capability 7.5).
+vllm>=0.6
+# optional: Parakeet / Canary via NeMo
+# nemo_toolkit[asr]

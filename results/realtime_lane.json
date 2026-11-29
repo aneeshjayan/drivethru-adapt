@@ -1,0 +1,3335 @@
+{
+ "args": {
+  "n": 10,
+  "modes": [
+   "baseline",
+   "semantic"
+  ],
+  "snr": 5.0,
+  "ser": -6.0,
+  "config": "configs/pipeline.yaml",
+  "set": [],
+  "seed": 21
+ },
+ "rows": [
+  {
+   "conv": "conv00",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": true,
+   "answered": false
+  },
+  {
+   "conv": "conv00",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 813.1867998838427,
+   "voice_to_voice_ms": 813.1873998884114,
+   "to_reply_ms": 2188.187399888411,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.268699998036027,
+   "tts_first_ms": 527.1256999112666,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "That's all.",
+   "reply": "Great. I have 1 medium Fountain Soda. Your total is $2.49. Please pull forward to the window."
+  },
+  {
+   "conv": "conv01",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv01",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 834.1717999335394,
+   "voice_to_voice_ms": 834.1732998285459,
+   "to_reply_ms": 2209.1732998285456,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.9224000386893749,
+   "tts_first_ms": 493.0410000961274,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "That's all.",
+   "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window."
+  },
+  {
+   "conv": "conv02",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 980.4203997645526,
+   "voice_to_voice_ms": 980.4213997721671,
+   "to_reply_ms": 2355.421399772167,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.2397000100463629,
+   "tts_first_ms": 661.9668998755515,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "I can just I'll have a 110 piece strips and a weight, 6 piece on the crispy tenders thanks.",
+   "reply": "What size Crispy Tenders?"
+  },
+  {
+   "conv": "conv02",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 972.1659001521772,
+   "voice_to_voice_ms": 972.1682999376213,
+   "to_reply_ms": 2347.168299937621,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.8057998493313789,
+   "tts_first_ms": 395.52449993789196,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 1 Crispy Tenders; 1 6 piece Crispy Tenders. Your total is $15.98. Please pull forward to the window."
+  },
+  {
+   "conv": "conv03",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv03",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 939.0981997176997,
+   "voice_to_voice_ms": 939.0985997207455,
+   "to_reply_ms": 2314.0985997207454,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.2121000327169895,
+   "tts_first_ms": 686.7752000689507,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "I want um one double mesa, no onions and extra cheese that'll be all. Yeah, that's everything.",
+   "reply": "I have 1 Double Mesa Melt (extra cheese, no onions). Your total is $9.49. Anything else?"
+  },
+  {
+   "conv": "conv04",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv04",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 890.4881995823235,
+   "voice_to_voice_ms": 890.4887995868922,
+   "to_reply_ms": 2265.488799586892,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.7897999603301287,
+   "tts_first_ms": 402.04859990626574,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Please pull forward to the window."
+  },
+  {
+   "conv": "conv05",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv05",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "correction",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 687.3766999971132,
+   "voice_to_voice_ms": 687.3774001188586,
+   "to_reply_ms": 2062.3774001188585,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.526599982753396,
+   "tts_first_ms": 510.2386998478323,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "And three sunset. Stack no pickles, that's it. Actually. Can you make the iced tea a medium?",
+   "reply": "I have 1 medium Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack (no pickles). Your total is $39.64. Anything else?"
+  },
+  {
+   "conv": "conv05",
+   "mode": "baseline",
+   "turn": 2,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv06",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1026.3387000095108,
+   "voice_to_voice_ms": 1026.3404001388708,
+   "to_reply_ms": 2401.340400138871,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 2.433300018310547,
+   "tts_first_ms": 558.7840999942273,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "2 sunset stack with extra cheese and add bacon and 1 firebird with no pickles and add cheese and also um 2 large or chata extra whip and uh two large fries and also a pizza.",
+   "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 large Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $46.53. Anything else?"
+  },
+  {
+   "conv": "conv06",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "correction",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 997.2069000918395,
+   "voice_to_voice_ms": 997.2073000948853,
+   "to_reply_ms": 2372.2073000948853,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.9861001744866371,
+   "tts_first_ms": 560.1894999854267,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "Actually can you make the orchada shake a small?",
+   "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Anything else?"
+  },
+  {
+   "conv": "conv06",
+   "mode": "baseline",
+   "turn": 2,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 992.5760997738706,
+   "voice_to_voice_ms": 992.5764997769164,
+   "to_reply_ms": 2367.5764997769165,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.4579000417143106,
+   "tts_first_ms": 437.47509992681444,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "No, that's it, thanks.",
+   "reply": "Great. I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Please pull forward to the window."
+  },
+  {
+   "conv": "conv07",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1055.660099741072,
+   "voice_to_voice_ms": 1055.6604997441177,
+   "to_reply_ms": 2430.6604997441177,
+   "stt_wait_ms": 8.041300559415987,
+   "agent_ms": 1.6000999603420496,
+   "tts_first_ms": 712.2025999706239,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "Can I get a chipotle ranchero? Add avocado, that'll be all.",
+   "reply": "I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Anything else?"
+  },
+  {
+   "conv": "conv07",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 923.7564002536232,
+   "voice_to_voice_ms": 923.7579003814602,
+   "to_reply_ms": 2298.7579003814603,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.8278999011963606,
+   "tts_first_ms": 383.079000050202,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Please pull forward to the window."
+  },
+  {
+   "conv": "conv08",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv08",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 786.030800333247,
+   "voice_to_voice_ms": 786.0315004549925,
+   "to_reply_ms": 2161.0315004549925,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.4783999174833298,
+   "tts_first_ms": 374.8839998152107,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "That's all.",
+   "reply": "Great. I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Please pull forward to the window."
+  },
+  {
+   "conv": "conv09",
+   "mode": "baseline",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv09",
+   "mode": "baseline",
+   "turn": 1,
+   "kind": "correction",
+   "broken": false,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv09",
+   "mode": "baseline",
+   "turn": 2,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv00",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": true,
+   "answered": false
+  },
+  {
+   "conv": "conv00",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 785.3734997753072,
+   "voice_to_voice_ms": 853.7472002953308,
+   "to_reply_ms": 853.7472002953308,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.5356001202017069,
+   "tts_first_ms": 372.4482001271099,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "That's all.",
+   "reply": "Great. I have 1 medium Fountain Soda (light ice, no ice). Your total is $2.49. Please pull forward to the window."
+  },
+  {
+   "conv": "conv01",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 729.2081002239108,
+   "voice_to_voice_ms": 948.1650996208159,
+   "to_reply_ms": 948.1650996208159,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.3801998682320118,
+   "tts_first_ms": 407.14040002785623,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "That's it.",
+   "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window."
+  },
+  {
+   "conv": "conv01",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 514.6575999073661,
+   "voice_to_voice_ms": 850.10359983891,
+   "to_reply_ms": 850.10359983891,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.2839999981224537,
+   "tts_first_ms": 416.0068000201136,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "That's all.",
+   "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window."
+  },
+  {
+   "conv": "conv02",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 820.779800172895,
+   "voice_to_voice_ms": 820.7808001805095,
+   "to_reply_ms": 2195.7808001805097,
+   "stt_wait_ms": 132.9579000081864,
+   "agent_ms": 2.427399856969714,
+   "tts_first_ms": 592.3238999675959,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "I'll have a 110 piece strips and a weight, 6 piece on the crispy tenders thanks.",
+   "reply": "What size Crispy Tenders?"
+  },
+  {
+   "conv": "conv02",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 792.7176996786152,
+   "voice_to_voice_ms": 1096.2175001297164,
+   "to_reply_ms": 1096.2175001297164,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.1307999957352877,
+   "tts_first_ms": 461.9652000255883,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 1 Crispy Tenders; 1 6 piece Crispy Tenders. Your total is $15.98. Please pull forward to the window."
+  },
+  {
+   "conv": "conv03",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv03",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 641.3899999577559,
+   "voice_to_voice_ms": 641.3925999775536,
+   "to_reply_ms": 2016.3925999775536,
+   "stt_wait_ms": 3.686100160702921,
+   "agent_ms": 2.9897999484091997,
+   "tts_first_ms": 685.2318998426199,
+   "tts_first_cached": false,
+   "speculative": false,
+   "ack": true,
+   "heard": "I want him one double mesa, no. No onions and extra cheese that'll be all. Yeah, that's everything.",
+   "reply": "I have 1 Double Mesa Melt (extra cheese, no onions). Your total is $9.49. Anything else?"
+  },
+  {
+   "conv": "conv04",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1136.854099975899,
+   "voice_to_voice_ms": 1136.8552001006904,
+   "to_reply_ms": 2511.8552001006906,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.649100100621581,
+   "tts_first_ms": 533.8619998656213,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "Um, a three small waffle fries plus one large fountain soda plus, like a one small or chata shake.",
+   "reply": "I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Anything else?"
+  },
+  {
+   "conv": "conv04",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 730.8603996224718,
+   "voice_to_voice_ms": 730.8616995159554,
+   "to_reply_ms": 2105.8616995159555,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.8616000413894653,
+   "tts_first_ms": 392.2524999361485,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Please pull forward to the window."
+  },
+  {
+   "conv": "conv05",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv05",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "correction",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv05",
+   "mode": "semantic",
+   "turn": 2,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 761.662300275642,
+   "voice_to_voice_ms": 961.1092001572281,
+   "to_reply_ms": 961.1092001572281,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.7315999828279018,
+   "tts_first_ms": 379.519599955529,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "No, that's it. Thanks.",
+   "reply": "Great. I have 1 medium Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack. Your total is $39.64. Please pull forward to the window."
+  },
+  {
+   "conv": "conv06",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1169.1406999062756,
+   "voice_to_voice_ms": 1169.1414999123672,
+   "to_reply_ms": 2544.141499912369,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 1.799300080165267,
+   "tts_first_ms": 571.8717998825014,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "Wait. 2 sunset stack with extra cheese and add bacon and 1 firebird with no pickles and add cheese and also um 2 large or chata extra whip and uh 2 large fries and also a pizza.",
+   "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 large Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $46.53. Anything else?"
+  },
+  {
+   "conv": "conv06",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "correction",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1010.2820001170087,
+   "voice_to_voice_ms": 1010.2829002402771,
+   "to_reply_ms": 2385.2829002402773,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.9421000722795725,
+   "tts_first_ms": 540.7275999896228,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "Actually can you make the orchada shake a small?",
+   "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Anything else?"
+  },
+  {
+   "conv": "conv06",
+   "mode": "semantic",
+   "turn": 2,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 814.6226999722472,
+   "voice_to_voice_ms": 1148.8689999654937,
+   "to_reply_ms": 1148.8689999654937,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.4950999282300472,
+   "tts_first_ms": 383.73529980890453,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "No that's it, thanks.",
+   "reply": "Great. I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Please pull forward to the window."
+  },
+  {
+   "conv": "conv07",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 880.0185999646768,
+   "voice_to_voice_ms": 880.0195999722913,
+   "to_reply_ms": 2255.0195999722914,
+   "stt_wait_ms": 47.298499913885905,
+   "agent_ms": 1.3435999862849712,
+   "tts_first_ms": 630.2980999462306,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": true,
+   "heard": "Can I get a chipotle ranchero? Add avocado that'll be all.",
+   "reply": "I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Anything else?"
+  },
+  {
+   "conv": "conv07",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "barge_close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 766.2538995966308,
+   "voice_to_voice_ms": 1013.8569001201531,
+   "to_reply_ms": 1013.8569001201531,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.7690000347793102,
+   "tts_first_ms": 392.84670003689826,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "Yeah, that's everything.",
+   "reply": "Great. I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Please pull forward to the window."
+  },
+  {
+   "conv": "conv08",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv08",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "close",
+   "broken": true,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 620.1631998922678,
+   "voice_to_voice_ms": 861.07219950296,
+   "to_reply_ms": 861.07219950296,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.447999918833375,
+   "tts_first_ms": 384.1136998962611,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "That's all.",
+   "reply": "Great. I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Please pull forward to the window."
+  },
+  {
+   "conv": "conv09",
+   "mode": "semantic",
+   "turn": 0,
+   "kind": "order",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv09",
+   "mode": "semantic",
+   "turn": 1,
+   "kind": "correction",
+   "broken": true,
+   "has_pause": false,
+   "answered": false
+  },
+  {
+   "conv": "conv09",
+   "mode": "semantic",
+   "turn": 2,
+   "kind": "close",
+   "broken": false,
+   "has_pause": false,
+   "answered": true,
+   "eot_ms": 1544.4947001710539,
+   "voice_to_voice_ms": 1544.4947001710539,
+   "to_reply_ms": 1544.4947001710539,
+   "stt_wait_ms": 0.0,
+   "agent_ms": 0.3138999454677105,
+   "tts_first_ms": 714.3235001713037,
+   "tts_first_cached": false,
+   "speculative": true,
+   "ack": false,
+   "heard": "Can you make the prickly pear. Lemonade and",
+   "reply": "Let me get a team member to help you with that, one moment."
+  }
+ ],
+ "convs": [
+  {
+   "conv": "conv00",
+   "mode": "baseline",
+   "order_exact": 0.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "light ice",
+      "no ice"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.448744100145996,
+     "t_eager": null,
+     "text": "Welcome.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.4487453001551334,
+     "reply_at": 3.8237453001551334,
+     "first_audio_at": 2.4487453001551334,
+     "reply_end": 7.523745300155133,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.8210001289844513,
+     "tts_first_ms": 805.6365000084043,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 6.13369590013288,
+     "t_eager": null,
+     "text": "One medium fountain soda. No icing up.",
+     "reply": "I have 1 medium Fountain Soda. Your total is $2.49. Anything else?",
+     "speculative": false,
+     "ack_at": 6.133696500137448,
+     "reply_at": 7.508696500137448,
+     "first_audio_at": 6.133696500137448,
+     "reply_end": 13.608696500137448,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.2972999829798937,
+     "tts_first_ms": 710.5770001653582,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 9.97194989987649,
+     "t_eager": null,
+     "text": "Light ice, that's everything.",
+     "reply": "Great. I have 1 medium Fountain Soda. Your total is $2.49. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 9.971950699882582,
+     "reply_at": 11.346950699882582,
+     "first_audio_at": 9.971950699882582,
+     "reply_end": 19.421950699882583,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7666000165045261,
+     "tts_first_ms": 437.21029977314174,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 11.273186799883842,
+     "t_eager": null,
+     "text": "That's all.",
+     "reply": "Great. I have 1 medium Fountain Soda. Your total is $2.49. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 11.27318739988841,
+     "reply_at": 12.64818739988841,
+     "first_audio_at": 11.27318739988841,
+     "reply_end": 20.723187399888413,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.268699998036027,
+     "tts_first_ms": 527.1256999112666,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 9.070875000000001,
+     "speech": [
+      [
+       2.49,
+       5.220000000000001
+      ],
+      [
+       7.670875,
+       9.070875000000001
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 9.44,
+     "end": 10.459999999999999,
+     "speech": [
+      [
+       9.799999999999999,
+       10.459999999999999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv01",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "c01",
+     "qty": 2,
+     "size": "4 piece",
+     "modifiers": [
+      "spicy"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "c01",
+     "qty": 2,
+     "size": "4 piece",
+     "modifiers": [
+      "spicy"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 8.86597870006226,
+     "t_eager": null,
+     "text": "Could I get three Chipotle Ranchero?",
+     "reply": "I have 3 Chipotle Ranchero. Your total is $24.87. Anything else?",
+     "speculative": false,
+     "ack_at": 8.865979700069875,
+     "reply_at": 10.240979700069875,
+     "first_audio_at": 8.865979700069875,
+     "reply_end": 16.640979700069877,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.8429998997598886,
+     "tts_first_ms": 961.1676998902112,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 13.045101999808104,
+     "t_eager": null,
+     "text": "plus two four piece crispy tenders with spicy.",
+     "reply": "I have 3 Chipotle Ranchero; 2 4 piece Crispy Tenders (spicy). Your total is $38.85. Anything else?",
+     "speculative": false,
+     "ack_at": 13.045103899706156,
+     "reply_at": 14.420103899706156,
+     "first_audio_at": 13.045103899706156,
+     "reply_end": 23.420103899706156,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.113399863243103,
+     "tts_first_ms": 766.7829000856727,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 18.013225300079213,
+     "t_eager": null,
+     "text": "actually make. That four Chipotle Ranchero.",
+     "reply": "I have 4 Chipotle Ranchero; 2 4 piece Crispy Tenders (spicy). Your total is $47.14. Anything else?",
+     "speculative": false,
+     "ack_at": 18.01322600020096,
+     "reply_at": 19.38822600020096,
+     "first_audio_at": 18.01322600020096,
+     "reply_end": 28.613226000200957,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.4811000544577837,
+     "tts_first_ms": 685.3751998860389,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 21.822496300088243,
+     "t_eager": null,
+     "text": "Plus yeah. Scratch the Chipotle Ranchero.",
+     "reply": "I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Anything else?",
+     "speculative": false,
+     "ack_at": 21.82249689985998,
+     "reply_at": 23.19749689985998,
+     "first_audio_at": 21.82249689985998,
+     "reply_end": 31.09749689985998,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7068000268191099,
+     "tts_first_ms": 772.7504000067711,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 4,
+     "t_eot": 23.45922990016639,
+     "t_eager": null,
+     "text": "That's it.",
+     "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 23.459230600288137,
+     "reply_at": 24.834230600288137,
+     "first_audio_at": 23.459230600288137,
+     "reply_end": 33.734230600288136,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7342000026255846,
+     "tts_first_ms": 471.14180005155504,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 5,
+     "t_eot": 25.03417179993354,
+     "t_eager": null,
+     "text": "That's all.",
+     "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 25.034173299828545,
+     "reply_at": 26.409173299828545,
+     "first_audio_at": 25.034173299828545,
+     "reply_end": 35.309173299828544,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.9224000386893749,
+     "tts_first_ms": 493.0410000961274,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.44,
+     "end": 22.560000000000002,
+     "speech": [
+      [
+       5.73,
+       22.560000000000002
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 23.2,
+     "end": 24.2,
+     "speech": [
+      [
+       23.439999999999998,
+       24.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv02",
+   "mode": "baseline",
+   "order_exact": 0.0,
+   "barge_stop_ms": [
+    539.9999999999991
+   ],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": "6 piece",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": "6 piece",
+     "modifiers": []
+    },
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": null,
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 8.060420399764553,
+     "t_eager": null,
+     "text": "I can just I'll have a 110 piece strips and a weight, 6 piece on the crispy tenders thanks.",
+     "reply": "What size Crispy Tenders?",
+     "speculative": false,
+     "ack_at": 8.060421399772167,
+     "reply_at": 9.435421399772167,
+     "first_audio_at": 8.060421399772167,
+     "reply_end": 11.535421399772167,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.2397000100463629,
+     "tts_first_ms": 661.9668998755515,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 12.562165900152177,
+     "t_eager": null,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 1 Crispy Tenders; 1 6 piece Crispy Tenders. Your total is $15.98. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 12.562168299937621,
+     "reply_at": 13.937168299937621,
+     "first_audio_at": 12.562168299937621,
+     "reply_end": 23.83716829993762,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.8057998493313789,
+     "tts_first_ms": 395.52449993789196,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.24,
+     "end": 7.08,
+     "speech": [
+      [
+       2.4600000000000004,
+       7.08
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 10.4,
+     "end": 11.59,
+     "speech": [
+      [
+       10.63,
+       11.59
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv03",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    null
+   ],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "b02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "extra cheese",
+      "no onions"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "extra cheese",
+      "no onions"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.3106615999806674,
+     "t_eager": null,
+     "text": "Welcome.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.3106631001085045,
+     "reply_at": 3.6856631001085045,
+     "first_audio_at": 2.3106631001085045,
+     "reply_end": 7.385663100108504,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.426099868491292,
+     "tts_first_ms": 786.9217998813838,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 9.3490981997177,
+     "t_eager": null,
+     "text": "I want um one double mesa, no onions and extra cheese that'll be all. Yeah, that's everything.",
+     "reply": "I have 1 Double Mesa Melt (extra cheese, no onions). Your total is $9.49. Anything else?",
+     "speculative": false,
+     "ack_at": 9.349098599720746,
+     "reply_at": 10.724098599720746,
+     "first_audio_at": 9.349098599720746,
+     "reply_end": 19.024098599720745,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.2121000327169895,
+     "tts_first_ms": 686.7752000689507,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 6.44,
+     "speech": [
+      [
+       2.38,
+       6.44
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 6.88,
+     "end": 8.41,
+     "speech": [
+      [
+       7.13,
+       8.41
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv04",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    859.0
+   ],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d02",
+     "qty": 1,
+     "size": "small",
+     "modifiers": []
+    },
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "large",
+     "modifiers": []
+    },
+    {
+     "item_id": "s01",
+     "qty": 3,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d02",
+     "qty": 1,
+     "size": "small",
+     "modifiers": []
+    },
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "large",
+     "modifiers": []
+    },
+    {
+     "item_id": "s01",
+     "qty": 3,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.316172499917448,
+     "t_eager": null,
+     "text": "Quick.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.316173400040716,
+     "reply_at": 3.691173400040716,
+     "first_audio_at": 2.316173400040716,
+     "reply_end": 7.391173400040715,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.6986998487263918,
+     "tts_first_ms": 811.9417000561953,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 9.81452649993822,
+     "t_eager": null,
+     "text": "Um, a three small waffle fries plus one large fountain soda plus like a one small or chata shake.",
+     "reply": "I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Anything else?",
+     "speculative": false,
+     "ack_at": 9.814526899941265,
+     "reply_at": 11.189526899941265,
+     "first_audio_at": 9.814526899941265,
+     "reply_end": 21.289526899941265,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.6846000216901302,
+     "tts_first_ms": 556.6607001237571,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 11.740488199582323,
+     "t_eager": null,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 11.740488799586892,
+     "reply_at": 13.115488799586892,
+     "first_audio_at": 11.740488799586892,
+     "reply_end": 24.790488799586893,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7897999603301287,
+     "tts_first_ms": 402.04859990626574,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 8.85,
+     "speech": [
+      [
+       2.5,
+       8.85
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 9.28,
+     "end": 10.85,
+     "speech": [
+      [
+       9.68,
+       10.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv05",
+   "mode": "baseline",
+   "order_exact": 0.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "b01",
+     "qty": 3,
+     "size": null,
+     "modifiers": [
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "extra spicy",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d03",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "no ice",
+      "unsweetened"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b01",
+     "qty": 3,
+     "size": null,
+     "modifiers": [
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "extra spicy",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d03",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "unsweetened"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 9.661060599982738,
+     "t_eager": null,
+     "text": "Could I get one small iced tea with unsweetened",
+     "reply": "I have 1 small Iced Tea (unsweetened). Your total is $1.99. Anything else?",
+     "speculative": false,
+     "ack_at": 9.661061499873176,
+     "reply_at": 11.036061499873176,
+     "first_audio_at": 9.661061499873176,
+     "reply_end": 18.436061499873176,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.1926000006496906,
+     "tts_first_ms": 825.8535999339074,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 11.599007599735632,
+     "t_eager": null,
+     "text": "and no eyes.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 11.599008599743247,
+     "reply_at": 12.974008599743247,
+     "first_audio_at": 11.599008599743247,
+     "reply_end": 16.674008599743246,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.4342000465840101,
+     "tts_first_ms": 836.76219987683,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 18.311302499854936,
+     "t_eager": null,
+     "text": "Two spicy chicken sandwich. with no pickles. and extra spicy.",
+     "reply": "I have 1 small Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles). Your total is $16.57. Anything else?",
+     "speculative": false,
+     "ack_at": 18.31130319997668,
+     "reply_at": 19.68630319997668,
+     "first_audio_at": 18.31130319997668,
+     "reply_end": 30.23630319997668,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.41370000690221786,
+     "tts_first_ms": 775.3975000232458,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 26.78737669999711,
+     "t_eager": null,
+     "text": "And three sunset. Stack no pickles, that's it. Actually. Can you make the iced tea a medium?",
+     "reply": "I have 1 medium Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack (no pickles). Your total is $39.64. Anything else?",
+     "speculative": false,
+     "ack_at": 26.787377400118856,
+     "reply_at": 28.162377400118856,
+     "first_audio_at": 26.787377400118856,
+     "reply_end": 40.837377400118854,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.526599982753396,
+     "tts_first_ms": 510.2386998478323,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.44,
+     "end": 22.1,
+     "speech": [
+      [
+       5.73,
+       22.1
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 22.56,
+     "end": 26.099999999999998,
+     "speech": [
+      [
+       22.83,
+       26.099999999999998
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 41.6,
+     "end": 43.160000000000004,
+     "speech": [
+      [
+       41.86,
+       43.160000000000004
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv06",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "b01",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "add bacon",
+      "extra cheese"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add cheese",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": [
+      "extra whip"
+     ]
+    },
+    {
+     "item_id": "s01",
+     "qty": 2,
+     "size": "large",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b01",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "add bacon",
+      "extra cheese"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add cheese",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": [
+      "extra whip"
+     ]
+    },
+    {
+     "item_id": "s01",
+     "qty": 2,
+     "size": "large",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.151628900244832,
+     "t_eager": null,
+     "text": "We have it.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.1516300001367927,
+     "reply_at": 3.5266300001367927,
+     "first_audio_at": 2.1516300001367927,
+     "reply_end": 7.226630000136792,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.2772000152617693,
+     "tts_first_ms": 778.817699989304,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 20.54633870000951,
+     "t_eager": null,
+     "text": "2 sunset stack with extra cheese and add bacon and 1 firebird with no pickles and add cheese and also um 2 large or chata extra whip and uh two large fries and also a pizza.",
+     "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 large Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $46.53. Anything else?",
+     "speculative": false,
+     "ack_at": 20.54634040013887,
+     "reply_at": 21.92134040013887,
+     "first_audio_at": 20.54634040013887,
+     "reply_end": 37.29634040013887,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 2.433300018310547,
+     "tts_first_ms": 558.7840999942273,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 41.337206900091836,
+     "t_eager": null,
+     "text": "Actually can you make the orchada shake a small?",
+     "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Anything else?",
+     "speculative": false,
+     "ack_at": 41.33720730009488,
+     "reply_at": 42.71220730009488,
+     "first_audio_at": 41.33720730009488,
+     "reply_end": 57.86220730009488,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.9861001744866371,
+     "tts_first_ms": 560.1894999854267,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 60.872576099773866,
+     "t_eager": null,
+     "text": "No, that's it, thanks.",
+     "reply": "Great. I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 60.87257649977691,
+     "reply_at": 62.24757649977691,
+     "first_audio_at": 60.87257649977691,
+     "reply_end": 78.99757649977691,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.4579000417143106,
+     "tts_first_ms": 437.47509992681444,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 7.84,
+     "end": 19.52,
+     "speech": [
+      [
+       8.11,
+       19.52
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 38.08,
+     "end": 40.339999999999996,
+     "speech": [
+      [
+       38.3,
+       40.339999999999996
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 58.72,
+     "end": 59.879999999999995,
+     "speech": [
+      [
+       58.94,
+       59.879999999999995
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv07",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    543.9999999999987
+   ],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "b03",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add avocado"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b03",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add avocado"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 10.315660099741072,
+     "t_eager": null,
+     "text": "Can I get a chipotle ranchero? Add avocado, that'll be all.",
+     "reply": "I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Anything else?",
+     "speculative": false,
+     "ack_at": 10.315660499744117,
+     "reply_at": 11.690660499744117,
+     "first_audio_at": 10.315660499744117,
+     "reply_end": 19.365660499744116,
+     "stt_wait_ms": 8.041300559415987,
+     "agent_ms": 1.6000999603420496,
+     "tts_first_ms": 712.2025999706239,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 17.343756400253625,
+     "t_eager": null,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 17.343757900381462,
+     "reply_at": 18.718757900381462,
+     "first_audio_at": 17.343757900381462,
+     "reply_end": 27.743757900381464,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.8278999011963606,
+     "tts_first_ms": 383.079000050202,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.6,
+     "end": 9.26,
+     "speech": [
+      [
+       5.88,
+       9.26
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 14.88,
+     "end": 16.42,
+     "speech": [
+      [
+       15.13,
+       16.42
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv08",
+   "mode": "baseline",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d01",
+     "qty": 3,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d01",
+     "qty": 3,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.331401000041515,
+     "t_eager": null,
+     "text": "Wink",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.331402100166306,
+     "reply_at": 3.706402100166306,
+     "first_audio_at": 2.331402100166306,
+     "reply_end": 7.406402100166305,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.22569997236132622,
+     "tts_first_ms": 770.5600999761373,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 7.585725499996916,
+     "t_eager": null,
+     "text": "I'll have two small orchata shake and three medium pear lemonade thanks.",
+     "reply": "I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Anything else?",
+     "speculative": false,
+     "ack_at": 7.585726100001485,
+     "reply_at": 8.960726100001484,
+     "first_audio_at": 7.585726100001485,
+     "reply_end": 17.710726100001484,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.1448001023381948,
+     "tts_first_ms": 524.5701998937875,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 8.856030800333247,
+     "t_eager": null,
+     "text": "That's all.",
+     "reply": "Great. I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Please pull forward to the window.",
+     "speculative": false,
+     "ack_at": 8.856031500454993,
+     "reply_at": 10.231031500454993,
+     "first_audio_at": 8.856031500454993,
+     "reply_end": 20.481031500454996,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.4783999174833298,
+     "tts_first_ms": 374.8839998152107,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 6.58,
+     "speech": [
+      [
+       2.48,
+       6.58
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 7.04,
+     "end": 8.07,
+     "speech": [
+      [
+       7.4,
+       8.07
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv09",
+   "mode": "baseline",
+   "order_exact": 0.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d01",
+     "qty": 2,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "s02",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": []
+    }
+   ],
+   "order": [],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.148720699986443,
+     "t_eager": null,
+     "text": "Wake up.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": false,
+     "ack_at": 2.1487219998799265,
+     "reply_at": 3.5237219998799265,
+     "first_audio_at": 2.1487219998799265,
+     "reply_end": 7.223721999879926,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.48310006968677044,
+     "tts_first_ms": 777.625699993223,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 10.299281000168994,
+     "t_eager": null,
+     "text": "Too small, prickly.",
+     "reply": "Let me get a team member to help you with that, one moment.",
+     "speculative": false,
+     "ack_at": 10.299282600181177,
+     "reply_at": 11.674282600181177,
+     "first_audio_at": 10.299282600181177,
+     "reply_end": 15.899282600181177,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.0021000634878874,
+     "tts_first_ms": 734.8209999036044,
+     "tts_first_cached": false,
+     "handoff": true
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 7.84,
+     "end": 15.17,
+     "speech": [
+      [
+       8.1,
+       15.17
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 16.64,
+     "end": 21.79,
+     "speech": [
+      [
+       16.91,
+       21.79
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 29.92,
+     "end": 31.48,
+     "speech": [
+      [
+       30.180000000000003,
+       31.48
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv00",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "light ice",
+      "no ice"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "light ice",
+      "no ice"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.468899199748412,
+     "t_eager": 1.826844700369984,
+     "text": "Welcome.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 2.6287409004196522,
+     "first_audio_at": 2.6287409004196522,
+     "reply_end": 6.3287409004196515,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.27469987981021404,
+     "tts_first_ms": 801.6215001698583,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 9.814876300273463,
+     "t_eager": 9.686687699658796,
+     "text": "One medium fountain soda, no ice in Uh. Light ice, that's everything.",
+     "reply": "I have 1 medium Fountain Soda (light ice, no ice). Your total is $2.49. Anything else?",
+     "speculative": true,
+     "ack_at": 9.8148772001639,
+     "reply_at": 11.1898772001639,
+     "first_audio_at": 9.8148772001639,
+     "reply_end": 19.139877200163898,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 2.4935000110417604,
+     "tts_first_ms": 687.9656000528485,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 11.245373499775306,
+     "t_eager": 10.940763400048018,
+     "text": "That's all.",
+     "reply": "Great. I have 1 medium Fountain Soda (light ice, no ice). Your total is $2.49. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 11.31374720029533,
+     "first_audio_at": 11.31374720029533,
+     "reply_end": 20.76374720029533,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.5356001202017069,
+     "tts_first_ms": 372.4482001271099,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 9.070875000000001,
+     "speech": [
+      [
+       2.49,
+       5.220000000000001
+      ],
+      [
+       7.670875,
+       9.070875000000001
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 9.44,
+     "end": 10.459999999999999,
+     "speech": [
+      [
+       9.799999999999999,
+       10.459999999999999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv01",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "c01",
+     "qty": 2,
+     "size": "4 piece",
+     "modifiers": [
+      "spicy"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "c01",
+     "qty": 2,
+     "size": "4 piece",
+     "modifiers": [
+      "spicy"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.4689034000970427,
+     "t_eager": 1.9903642999287694,
+     "text": "When did",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 2.468905000109226,
+     "reply_at": 3.843905000109226,
+     "first_audio_at": 2.468905000109226,
+     "reply_end": 7.543905000109225,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.4110001027584076,
+     "tts_first_ms": 782.4901000130922,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 5.659858000138775,
+     "t_eager": 5.218066300386563,
+     "text": "Could I get me Chipotle Ranchero?",
+     "reply": "I have 1 Chipotle Ranchero. Your total is $8.29. Anything else?",
+     "speculative": true,
+     "ack_at": 5.659859600150958,
+     "reply_at": 7.034859600150958,
+     "first_audio_at": 5.659859600150958,
+     "reply_end": 12.984859600150958,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.5394001491367817,
+     "tts_first_ms": 886.2539001274854,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 9.95969330006279,
+     "t_eager": 9.353006400140002,
+     "text": "plus two four piece crispy tenders with spicy.",
+     "reply": "I have 1 Chipotle Ranchero; 2 4 piece Crispy Tenders (spicy). Your total is $22.27. Anything else?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 10.061758500179277,
+     "first_audio_at": 10.061758500179277,
+     "reply_end": 19.311758500179277,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.8125999011099339,
+     "tts_first_ms": 663.6551001574844,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 18.639260899685322,
+     "t_eager": 18.155174800120296,
+     "text": "Actually, That four Chipotle Ranchero. Plus Scratch the Chipotle Ranchero.",
+     "reply": "I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Anything else?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 18.924162300229074,
+     "first_audio_at": 18.924162300229074,
+     "reply_end": 26.824162300229073,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.5777000915259123,
+     "tts_first_ms": 768.4098000172526,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 4,
+     "t_eot": 19.929208100223914,
+     "t_eager": 19.74064449972473,
+     "text": "That's it.",
+     "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 20.14816509962082,
+     "first_audio_at": 20.14816509962082,
+     "reply_end": 29.04816509962082,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.3801998682320118,
+     "tts_first_ms": 407.14040002785623,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 5,
+     "t_eot": 31.274657599907368,
+     "t_eager": 30.945187499858438,
+     "text": "That's all.",
+     "reply": "Great. I have 2 4 piece Crispy Tenders (spicy). Your total is $13.98. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 31.61010359983891,
+     "first_audio_at": 31.61010359983891,
+     "reply_end": 40.51010359983891,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.2839999981224537,
+     "tts_first_ms": 416.0068000201136,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 19.200000000000003,
+     "speech": [
+      [
+       2.37,
+       19.200000000000003
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 29.76,
+     "end": 30.76,
+     "speech": [
+      [
+       30.0,
+       30.76
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv02",
+   "mode": "semantic",
+   "order_exact": 0.0,
+   "barge_stop_ms": [
+    543.000000000001
+   ],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": "6 piece",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": "6 piece",
+     "modifiers": []
+    },
+    {
+     "item_id": "c01",
+     "qty": 1,
+     "size": null,
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 11.100779800172896,
+     "t_eager": 10.792032100055367,
+     "text": "I'll have a 110 piece strips and a weight, 6 piece on the crispy tenders thanks.",
+     "reply": "What size Crispy Tenders?",
+     "speculative": true,
+     "ack_at": 11.10078080018051,
+     "reply_at": 12.47578080018051,
+     "first_audio_at": 11.10078080018051,
+     "reply_end": 14.57578080018051,
+     "stt_wait_ms": 132.9579000081864,
+     "agent_ms": 2.427399856969714,
+     "tts_first_ms": 592.3238999675959,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 15.422717699678614,
+     "t_eager": 15.092668800111861,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 1 Crispy Tenders; 1 6 piece Crispy Tenders. Your total is $15.98. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 15.726217500129716,
+     "first_audio_at": 15.726217500129716,
+     "reply_end": 25.626217500129716,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.1307999957352877,
+     "tts_first_ms": 461.9652000255883,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.44,
+     "end": 10.280000000000001,
+     "speech": [
+      [
+       5.66,
+       10.280000000000001
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 13.44,
+     "end": 14.629999999999999,
+     "speech": [
+      [
+       13.67,
+       14.629999999999999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv03",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    2953.9999999999995
+   ],
+   "false_barge_in": 2,
+   "gold": [
+    {
+     "item_id": "b02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "extra cheese",
+      "no onions"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "extra cheese",
+      "no onions"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.4561255998909477,
+     "t_eager": 1.9898979999870061,
+     "text": "When it",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 2.4561264997813854,
+     "reply_at": 3.8311264997813854,
+     "first_audio_at": 2.4561264997813854,
+     "reply_end": 7.531126499781385,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.2297000028192997,
+     "tts_first_ms": 794.974299846217,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 9.051389999957756,
+     "t_eager": 8.878636300051586,
+     "text": "I want him one double mesa, no. No onions and extra cheese that'll be all. Yeah, that's everything.",
+     "reply": "I have 1 Double Mesa Melt (extra cheese, no onions). Your total is $9.49. Anything else?",
+     "speculative": false,
+     "ack_at": 9.051392599977554,
+     "reply_at": 10.426392599977554,
+     "first_audio_at": 9.051392599977554,
+     "reply_end": 18.726392599977554,
+     "stt_wait_ms": 3.686100160702921,
+     "agent_ms": 2.9897999484091997,
+     "tts_first_ms": 685.2318998426199,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 10.77615540011786,
+     "t_eager": 10.401010899813846,
+     "text": "Not sure.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 10.776156500242651,
+     "reply_at": 12.151156500242651,
+     "first_audio_at": 10.776156500242651,
+     "reply_end": 15.85115650024265,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.9201000686734915,
+     "tts_first_ms": 860.7282999437302,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 6.44,
+     "speech": [
+      [
+       2.38,
+       6.44
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 6.88,
+     "end": 8.41,
+     "speech": [
+      [
+       7.13,
+       8.41
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv04",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    711.000000000002
+   ],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "d02",
+     "qty": 1,
+     "size": "small",
+     "modifiers": []
+    },
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "large",
+     "modifiers": []
+    },
+    {
+     "item_id": "s01",
+     "qty": 3,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d02",
+     "qty": 1,
+     "size": "small",
+     "modifiers": []
+    },
+    {
+     "item_id": "d04",
+     "qty": 1,
+     "size": "large",
+     "modifiers": []
+    },
+    {
+     "item_id": "s01",
+     "qty": 3,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 13.1868540999759,
+     "t_eager": 12.7171103000734,
+     "text": "Um, a three small waffle fries plus one large fountain soda plus, like a one small or chata shake.",
+     "reply": "I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Anything else?",
+     "speculative": true,
+     "ack_at": 13.186855200100691,
+     "reply_at": 14.561855200100691,
+     "first_audio_at": 13.186855200100691,
+     "reply_end": 24.661855200100693,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.649100100621581,
+     "tts_first_ms": 533.8619998656213,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 21.02086039962247,
+     "t_eager": 20.864498299965636,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 3 small Waffle Fries; 1 large Fountain Soda; 1 small Horchata Shake. Your total is $16.55. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": 21.020861699515955,
+     "reply_at": 22.395861699515955,
+     "first_audio_at": 21.020861699515955,
+     "reply_end": 34.07086169951595,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.8616000413894653,
+     "tts_first_ms": 392.2524999361485,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.28,
+     "end": 12.05,
+     "speech": [
+      [
+       5.7,
+       12.05
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 18.72,
+     "end": 20.29,
+     "speech": [
+      [
+       19.119999999999997,
+       20.29
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv05",
+   "mode": "semantic",
+   "order_exact": 0.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "b01",
+     "qty": 3,
+     "size": null,
+     "modifiers": [
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "extra spicy",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d03",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "no ice",
+      "unsweetened"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b01",
+     "qty": 3,
+     "size": null,
+     "modifiers": []
+    },
+    {
+     "item_id": "c02",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "extra spicy",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d03",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": [
+      "unsweetened"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.3027734002191576,
+     "t_eager": 1.9859622999373823,
+     "text": "Went.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 2.302774400226772,
+     "reply_at": 3.677774400226772,
+     "first_audio_at": 2.302774400226772,
+     "reply_end": 7.377774400226771,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.2701999619603157,
+     "tts_first_ms": 796.8639000318944,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 6.465228000050411,
+     "t_eager": 5.981729999957606,
+     "text": "Could I get one small iced tea with unsweetened",
+     "reply": "I have 1 small Iced Tea (unsweetened). Your total is $1.99. Anything else?",
+     "speculative": true,
+     "ack_at": 6.465229200059548,
+     "reply_at": 7.840229200059548,
+     "first_audio_at": 6.465229200059548,
+     "reply_end": 15.240229200059549,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.9461999870836735,
+     "tts_first_ms": 817.0368999708444,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 8.07284569973126,
+     "t_eager": 7.740792599804699,
+     "text": "And no eyes.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 8.072846999624744,
+     "reply_at": 9.447846999624744,
+     "first_audio_at": 8.072846999624744,
+     "reply_end": 13.147846999624745,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.38270000368356705,
+     "tts_first_ms": 765.2543999720365,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 14.932969000069425,
+     "t_eager": 14.457365599786863,
+     "text": "Two spicy chicken sandwich. with no pickles. and extra spicy.",
+     "reply": "I have 1 small Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles). Your total is $16.57. Anything else?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 15.230578699707985,
+     "first_audio_at": 15.230578699707985,
+     "reply_end": 25.780578699707984,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.27169985696673393,
+     "tts_first_ms": 772.9414000641555,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 4,
+     "t_eot": 19.42253830040805,
+     "t_eager": 19.24998330003582,
+     "text": "and three sunset. Stack no picture. That's it.",
+     "reply": "I have 1 small Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack. Your total is $39.04. Anything else?",
+     "speculative": true,
+     "ack_at": 19.422539200298488,
+     "reply_at": 20.797539200298488,
+     "first_audio_at": 19.422539200298488,
+     "reply_end": 32.27253920029849,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.991899985820055,
+     "tts_first_ms": 773.6096000298858,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 5,
+     "t_eot": 23.575134099675342,
+     "t_eager": 23.15843920010142,
+     "text": "Alchemy. Can you make the iced tea a medium?",
+     "reply": "I have 1 medium Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack. Your total is $39.64. Anything else?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 23.70997760013677,
+     "first_audio_at": 23.70997760013677,
+     "reply_end": 35.53497760013677,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.0199001990258694,
+     "tts_first_ms": 485.4389999527484,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 6,
+     "t_eot": 25.52166230027564,
+     "t_eager": 25.34057930015959,
+     "text": "No, that's it. Thanks.",
+     "reply": "Great. I have 1 medium Iced Tea (unsweetened); 2 Firebird Sandwich (extra spicy, no pickles); 3 Sunset Stack. Your total is $39.64. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 25.721109200157226,
+     "first_audio_at": 25.721109200157226,
+     "reply_end": 39.57597570021637,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7315999828279018,
+     "tts_first_ms": 379.519599955529,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 18.740000000000002,
+     "speech": [
+      [
+       2.37,
+       18.740000000000002
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 19.2,
+     "end": 22.74,
+     "speech": [
+      [
+       19.47,
+       22.74
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 23.2,
+     "end": 24.759999999999998,
+     "speech": [
+      [
+       23.46,
+       24.759999999999998
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv06",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "b01",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "add bacon",
+      "extra cheese"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add cheese",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": [
+      "extra whip"
+     ]
+    },
+    {
+     "item_id": "s01",
+     "qty": 2,
+     "size": "large",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b01",
+     "qty": 2,
+     "size": null,
+     "modifiers": [
+      "add bacon",
+      "extra cheese"
+     ]
+    },
+    {
+     "item_id": "c02",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add cheese",
+      "no pickles"
+     ]
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": [
+      "extra whip"
+     ]
+    },
+    {
+     "item_id": "s01",
+     "qty": 2,
+     "size": "large",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 14.929140699906275,
+     "t_eager": 14.623085900153965,
+     "text": "Wait. 2 sunset stack with extra cheese and add bacon and 1 firebird with no pickles and add cheese and also um 2 large or chata extra whip and uh 2 large fries and also a pizza.",
+     "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 large Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $46.53. Anything else?",
+     "speculative": true,
+     "ack_at": 14.929141499912367,
+     "reply_at": 16.30414149991237,
+     "first_audio_at": 14.929141499912367,
+     "reply_end": 31.67914149991237,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.799300080165267,
+     "tts_first_ms": 571.8717998825014,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 35.750282000117004,
+     "t_eager": 35.425307500306516,
+     "text": "Actually can you make the orchada shake a small?",
+     "reply": "I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Anything else?",
+     "speculative": true,
+     "ack_at": 35.75028290024027,
+     "reply_at": 37.12528290024027,
+     "first_audio_at": 35.75028290024027,
+     "reply_end": 52.27528290024027,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.9421000722795725,
+     "tts_first_ms": 540.7275999896228,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 55.09462269997224,
+     "t_eager": 54.79052830024622,
+     "text": "No that's it, thanks.",
+     "reply": "Great. I have 2 Sunset Stack (add bacon, extra cheese); 1 Firebird Sandwich (add cheese, no pickles); 2 small Horchata Shake (extra whip); 2 large Waffle Fries. Your total is $44.13. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 55.42886899996549,
+     "first_audio_at": 55.42886899996549,
+     "reply_end": 72.17886899996549,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.4950999282300472,
+     "tts_first_ms": 383.73529980890453,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 13.76,
+     "speech": [
+      [
+       2.35,
+       13.76
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 32.48,
+     "end": 34.739999999999995,
+     "speech": [
+      [
+       32.699999999999996,
+       34.739999999999995
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 53.12,
+     "end": 54.279999999999994,
+     "speech": [
+      [
+       53.339999999999996,
+       54.279999999999994
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv07",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [
+    545.9999999999993
+   ],
+   "false_barge_in": 0,
+   "gold": [
+    {
+     "item_id": "b03",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add avocado"
+     ]
+    }
+   ],
+   "order": [
+    {
+     "item_id": "b03",
+     "qty": 1,
+     "size": null,
+     "modifiers": [
+      "add avocado"
+     ]
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 9.820018599964678,
+     "t_eager": 9.493375399904325,
+     "text": "Can I get a chipotle ranchero? Add avocado that'll be all.",
+     "reply": "I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Anything else?",
+     "speculative": true,
+     "ack_at": 9.820019599972293,
+     "reply_at": 11.195019599972293,
+     "first_audio_at": 9.820019599972293,
+     "reply_end": 18.87001959997229,
+     "stt_wait_ms": 47.298499913885905,
+     "agent_ms": 1.3435999862849712,
+     "tts_first_ms": 630.2980999462306,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 16.706253899596632,
+     "t_eager": 16.560241200048477,
+     "text": "Yeah, that's everything.",
+     "reply": "Great. I have 1 Chipotle Ranchero (add avocado). Your total is $9.54. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 16.953856900120154,
+     "first_audio_at": 16.953856900120154,
+     "reply_end": 25.978856900120157,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.7690000347793102,
+     "tts_first_ms": 392.84670003689826,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 5.28,
+     "end": 8.940000000000001,
+     "speech": [
+      [
+       5.5600000000000005,
+       8.940000000000001
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "barge_close",
+     "start": 14.4,
+     "end": 15.940000000000001,
+     "speech": [
+      [
+       14.65,
+       15.940000000000001
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv08",
+   "mode": "semantic",
+   "order_exact": 1.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d01",
+     "qty": 3,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d01",
+     "qty": 3,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "d02",
+     "qty": 2,
+     "size": "small",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.304839900005609,
+     "t_eager": 2.001175999948755,
+     "text": "Wink",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 2.3048407998960467,
+     "reply_at": 3.6798407998960467,
+     "first_audio_at": 2.3048407998960467,
+     "reply_end": 7.379840799896046,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.2725000958889723,
+     "tts_first_ms": 783.4477000869811,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 7.408525199759752,
+     "t_eager": 7.100541299870238,
+     "text": "I'll have two small or chata-shaped. three medium pear lemonade thanks.",
+     "reply": "I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Anything else?",
+     "speculative": true,
+     "ack_at": 7.408525899648667,
+     "reply_at": 8.783525899648666,
+     "first_audio_at": 7.408525899648667,
+     "reply_end": 17.533525899648666,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 1.7341000493615866,
+     "tts_first_ms": 526.6915999818593,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 8.690163199892268,
+     "t_eager": 8.546510499687866,
+     "text": "That's all.",
+     "reply": "Great. I have 2 small Horchata Shake; 3 medium Prickly Pear Lemonade. Your total is $19.15. Please pull forward to the window.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 8.93107219950296,
+     "first_audio_at": 8.93107219950296,
+     "reply_end": 19.181072199502964,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.447999918833375,
+     "tts_first_ms": 384.1136998962611,
+     "tts_first_cached": false,
+     "handoff": false
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 6.58,
+     "speech": [
+      [
+       2.48,
+       6.58
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "close",
+     "start": 7.04,
+     "end": 8.07,
+     "speech": [
+      [
+       7.4,
+       8.07
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "conv": "conv09",
+   "mode": "semantic",
+   "order_exact": 0.0,
+   "barge_stop_ms": [],
+   "false_barge_in": 1,
+   "gold": [
+    {
+     "item_id": "d01",
+     "qty": 2,
+     "size": "medium",
+     "modifiers": []
+    },
+    {
+     "item_id": "s02",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": []
+    }
+   ],
+   "order": [
+    {
+     "item_id": "d01",
+     "qty": 2,
+     "size": "small",
+     "modifiers": []
+    },
+    {
+     "item_id": "s02",
+     "qty": 1,
+     "size": "medium",
+     "modifiers": []
+    }
+   ],
+   "turns_log": [
+    {
+     "turn": 0,
+     "t_eot": 2.4862230998463932,
+     "t_eager": 1.9726940000709146,
+     "text": "Welcome.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 2.73570199993439,
+     "first_audio_at": 2.73570199993439,
+     "reply_end": 6.435701999934389,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.24789990857243538,
+     "tts_first_ms": 762.7600999549031,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 1,
+     "t_eot": 5.488502899939195,
+     "t_eager": 5.014392900317907,
+     "text": "Um two. Small prickly pear.",
+     "reply": "I have 2 small Prickly Pear Lemonade. Your total is $5.58. Anything else?",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 5.734174200370908,
+     "first_audio_at": 5.734174200370908,
+     "reply_end": 12.134174200370907,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.42019993998110294,
+     "tts_first_ms": 719.3611001130193,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 2,
+     "t_eot": 9.974493699921295,
+     "t_eager": 9.651944999722764,
+     "text": "Medium onion rings, thanks.",
+     "reply": "I have 2 small Prickly Pear Lemonade; 1 medium Onion Rings. Your total is $9.67. Anything else?",
+     "speculative": true,
+     "ack_at": 9.974494499927387,
+     "reply_at": 11.349494499927387,
+     "first_audio_at": 9.974494499927387,
+     "reply_end": 20.199494499927386,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.5797999911010265,
+     "tts_first_ms": 700.4148000851274,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 3,
+     "t_eot": 11.255010200012475,
+     "t_eager": 11.087943499637769,
+     "text": "Yeah.",
+     "reply": "Sorry, I didn't catch that. What can I get for you?",
+     "speculative": true,
+     "ack_at": 11.255011500138789,
+     "reply_at": 12.630011500138789,
+     "first_audio_at": 11.255011500138789,
+     "reply_end": 16.330011500138788,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.15419977717101574,
+     "tts_first_ms": 780.898799886927,
+     "tts_first_cached": false,
+     "handoff": false
+    },
+    {
+     "turn": 4,
+     "t_eot": 18.464494700171052,
+     "t_eager": 15.56958469979465,
+     "text": "Can you make the prickly pear. Lemonade and",
+     "reply": "Let me get a team member to help you with that, one moment.",
+     "speculative": true,
+     "ack_at": null,
+     "reply_at": 18.464494700171052,
+     "first_audio_at": 18.464494700171052,
+     "reply_end": 22.689494700171053,
+     "stt_wait_ms": 0.0,
+     "agent_ms": 0.3138999454677105,
+     "tts_first_ms": 714.3235001713037,
+     "tts_first_cached": false,
+     "handoff": true
+    }
+   ],
+   "truth": [
+    {
+     "turn": 0,
+     "kind": "order",
+     "start": 2.08,
+     "end": 9.41,
+     "speech": [
+      [
+       2.34,
+       9.41
+      ]
+     ]
+    },
+    {
+     "turn": 1,
+     "kind": "correction",
+     "start": 9.76,
+     "end": 14.91,
+     "speech": [
+      [
+       10.03,
+       14.91
+      ]
+     ]
+    },
+    {
+     "turn": 2,
+     "kind": "close",
+     "start": 15.36,
+     "end": 16.919999999999998,
+     "speech": [
+      [
+       15.62,
+       16.919999999999998
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

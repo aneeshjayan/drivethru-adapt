@@ -1,0 +1,20 @@
+{
+  "brand": "Sunset Grill (fictional demo brand)",
+  "store_id": "SG-0001",
+  "items": [
+    {"id": "b01", "name": "Sunset Stack", "aliases": ["sunset burger", "the stack"], "category": "burger", "price": 7.49, "sizes": [], "modifiers": ["no onions", "no pickles", "extra cheese", "add bacon", "no sauce", "lettuce wrap"]},
+    {"id": "b02", "name": "Double Mesa Melt", "aliases": ["mesa melt", "double mesa"], "category": "burger", "price": 8.99, "sizes": [], "modifiers": ["no onions", "extra cheese", "add bacon", "add jalapenos"]},
+    {"id": "b03", "name": "Chipotle Ranchero", "aliases": ["ranchero", "chipotle burger"], "category": "burger", "price": 8.29, "sizes": [], "modifiers": ["no onions", "extra chipotle", "no sauce", "add avocado"]},
+    {"id": "c01", "name": "Crispy Tenders", "aliases": ["tenders", "chicken tenders", "strips"], "category": "chicken", "price": 6.99, "sizes": ["4 piece", "6 piece", "10 piece"], "modifiers": ["extra sauce", "spicy"]},
+    {"id": "c02", "name": "Firebird Sandwich", "aliases": ["firebird", "spicy chicken sandwich"], "category": "chicken", "price": 7.29, "sizes": [], "modifiers": ["no pickles", "extra spicy", "add cheese"]},
+    {"id": "s01", "name": "Waffle Fries", "aliases": ["fries", "waffles"], "category": "side", "price": 2.99, "sizes": ["small", "medium", "large"], "modifiers": ["no salt", "extra crispy"]},
+    {"id": "s02", "name": "Onion Rings", "aliases": ["rings"], "category": "side", "price": 3.49, "sizes": ["small", "medium", "large"], "modifiers": []},
+    {"id": "s03", "name": "Elote Cup", "aliases": ["elote", "street corn"], "category": "side", "price": 3.29, "sizes": [], "modifiers": ["no chili", "extra cheese"]},
+    {"id": "d01", "name": "Prickly Pear Lemonade", "aliases": ["pear lemonade", "prickly pear"], "category": "drink", "price": 2.79, "sizes": ["small", "medium", "large"], "modifiers": ["no ice", "light ice"]},
+    {"id": "d02", "name": "Horchata Shake", "aliases": ["horchata", "horchata milkshake"], "category": "drink", "price": 4.49, "sizes": ["small", "medium", "large"], "modifiers": ["extra whip", "no whip"]},
+    {"id": "d03", "name": "Iced Tea", "aliases": ["tea", "sweet tea"], "category": "drink", "price": 1.99, "sizes": ["small", "medium", "large"], "modifiers": ["unsweetened", "no ice", "light ice"]},
+    {"id": "d04", "name": "Fountain Soda", "aliases": ["soda", "coke", "pop", "drink"], "category": "drink", "price": 1.89, "sizes": ["small", "medium", "large"], "modifiers": ["no ice", "light ice"]}
+  ],
+  "size_upcharge": {"small": 0.0, "medium": 0.6, "large": 1.2, "4 piece": 0.0, "6 piece": 2.0, "10 piece": 5.0},
+  "modifier_upcharge": {"extra cheese": 0.5, "add bacon": 1.5, "add avocado": 1.25, "add cheese": 0.5, "add jalapenos": 0.4}
+}

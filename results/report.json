@@ -1,0 +1,273 @@
+{
+  "no_grounding": {
+    "by_snr": {
+      "0dB": {
+        "n": 50,
+        "wer": 0.2758,
+        "meer": 0.4754,
+        "order_exact_match": 0.12,
+        "item_f1": 0.483,
+        "qty_acc": 0.8384,
+        "mod_acc": 0.7273,
+        "containment": 0.12,
+        "latency_p50_ms": 0.14,
+        "latency_p95_ms": 0.22
+      },
+      "10dB": {
+        "n": 50,
+        "wer": 0.096,
+        "meer": 0.1463,
+        "order_exact_match": 0.44,
+        "item_f1": 0.7932,
+        "qty_acc": 0.9426,
+        "mod_acc": 0.9259,
+        "containment": 0.44,
+        "latency_p50_ms": 0.18,
+        "latency_p95_ms": 0.32
+      },
+      "20dB": {
+        "n": 50,
+        "wer": 0.038,
+        "meer": 0.0622,
+        "order_exact_match": 0.72,
+        "item_f1": 0.9571,
+        "qty_acc": 0.9633,
+        "mod_acc": 0.9683,
+        "containment": 0.72,
+        "latency_p50_ms": 0.2,
+        "latency_p95_ms": 0.43
+      },
+      "5dB": {
+        "n": 50,
+        "wer": 0.1903,
+        "meer": 0.3194,
+        "order_exact_match": 0.14,
+        "item_f1": 0.6299,
+        "qty_acc": 0.8229,
+        "mod_acc": 0.8292,
+        "containment": 0.14,
+        "latency_p50_ms": 0.18,
+        "latency_p95_ms": 0.27
+      }
+    },
+    "by_tag": {
+      "cancellation": {
+        "n": 28,
+        "wer": 0.152,
+        "meer": 0.2395,
+        "order_exact_match": 0.1786,
+        "item_f1": 0.669,
+        "qty_acc": 0.88,
+        "mod_acc": 0.7933,
+        "containment": 0.1786,
+        "latency_p50_ms": 0.23,
+        "latency_p95_ms": 0.42
+      },
+      "correction": {
+        "n": 92,
+        "wer": 0.1464,
+        "meer": 0.2002,
+        "order_exact_match": 0.3043,
+        "item_f1": 0.728,
+        "qty_acc": 0.7996,
+        "mod_acc": 0.885,
+        "containment": 0.3043,
+        "latency_p50_ms": 0.2,
+        "latency_p95_ms": 0.32
+      },
+      "off_menu": {
+        "n": 28,
+        "wer": 0.165,
+        "meer": 0.225,
+        "order_exact_match": 0.3214,
+        "item_f1": 0.7024,
+        "qty_acc": 0.7955,
+        "mod_acc": 0.8636,
+        "containment": 0.3214,
+        "latency_p50_ms": 0.15,
+        "latency_p95_ms": 0.29
+      },
+      "plain": {
+        "n": 80,
+        "wer": 0.1565,
+        "meer": 0.3079,
+        "order_exact_match": 0.45,
+        "item_f1": 0.7075,
+        "qty_acc": 0.9844,
+        "mod_acc": 0.875,
+        "containment": 0.45,
+        "latency_p50_ms": 0.14,
+        "latency_p95_ms": 0.34
+      }
+    }
+  },
+  "with_grounding": {
+    "by_snr": {
+      "0dB": {
+        "n": 50,
+        "wer": 0.2758,
+        "meer": 0.207,
+        "order_exact_match": 0.38,
+        "item_f1": 0.757,
+        "qty_acc": 0.8667,
+        "mod_acc": 0.8889,
+        "containment": 0.38,
+        "latency_p50_ms": 1.06,
+        "latency_p95_ms": 1.92
+      },
+      "10dB": {
+        "n": 50,
+        "wer": 0.096,
+        "meer": 0.0768,
+        "order_exact_match": 0.68,
+        "item_f1": 0.91,
+        "qty_acc": 0.9358,
+        "mod_acc": 0.9635,
+        "containment": 0.68,
+        "latency_p50_ms": 0.76,
+        "latency_p95_ms": 1.17
+      },
+      "20dB": {
+        "n": 50,
+        "wer": 0.038,
+        "meer": 0.0381,
+        "order_exact_match": 0.9,
+        "item_f1": 0.9838,
+        "qty_acc": 1.0,
+        "mod_acc": 0.9683,
+        "containment": 0.9,
+        "latency_p50_ms": 0.71,
+        "latency_p95_ms": 1.18
+      },
+      "5dB": {
+        "n": 50,
+        "wer": 0.1903,
+        "meer": 0.1134,
+        "order_exact_match": 0.46,
+        "item_f1": 0.8287,
+        "qty_acc": 0.8883,
+        "mod_acc": 0.9504,
+        "containment": 0.46,
+        "latency_p50_ms": 0.78,
+        "latency_p95_ms": 1.54
+      }
+    },
+    "by_tag": {
+      "cancellation": {
+        "n": 28,
+        "wer": 0.152,
+        "meer": 0.1224,
+        "order_exact_match": 0.4643,
+        "item_f1": 0.8315,
+        "qty_acc": 0.9103,
+        "mod_acc": 0.8462,
+        "containment": 0.4643,
+        "latency_p50_ms": 1.08,
+        "latency_p95_ms": 1.92
+      },
+      "correction": {
+        "n": 92,
+        "wer": 0.1464,
+        "meer": 0.0699,
+        "order_exact_match": 0.587,
+        "item_f1": 0.8969,
+        "qty_acc": 0.8519,
+        "mod_acc": 0.9546,
+        "containment": 0.587,
+        "latency_p50_ms": 0.83,
+        "latency_p95_ms": 1.57
+      },
+      "off_menu": {
+        "n": 28,
+        "wer": 0.165,
+        "meer": 0.0827,
+        "order_exact_match": 0.6071,
+        "item_f1": 0.8869,
+        "qty_acc": 0.8148,
+        "mod_acc": 0.963,
+        "containment": 0.6071,
+        "latency_p50_ms": 0.69,
+        "latency_p95_ms": 1.22
+      },
+      "plain": {
+        "n": 80,
+        "wer": 0.1565,
+        "meer": 0.1537,
+        "order_exact_match": 0.6375,
+        "item_f1": 0.8471,
+        "qty_acc": 0.9865,
+        "mod_acc": 0.9516,
+        "containment": 0.6375,
+        "latency_p50_ms": 0.65,
+        "latency_p95_ms": 1.33
+      }
+    }
+  },
+  "analytics": {
+    "orders": 200,
+    "no_handoff_rate": 1.0,
+    "avg_order_value": 18.1,
+    "turns_per_order": 1.0,
+    "nlu_latency_p50_ms": 0.78,
+    "nlu_latency_p95_ms": 1.54,
+    "top_misheard_terms": [
+      [
+        "crispy tendies -> crispy tenders",
+        10
+      ],
+      [
+        "firebert sandwich -> firebird sandwich",
+        10
+      ],
+      [
+        "medim -> medium",
+        9
+      ],
+      [
+        "lot cup -> elote cup",
+        7
+      ],
+      [
+        "orchata shake -> horchata shake",
+        7
+      ],
+      [
+        "nickels -> no pickles",
+        7
+      ],
+      [
+        "crispy tender -> crispy tenders",
+        6
+      ],
+      [
+        "elo tay cup -> elote cup",
+        6
+      ]
+    ],
+    "rejection_reasons": {},
+    "handoff_reasons": {},
+    "by_lane": {
+      "1": 1.0,
+      "2": 1.0
+    }
+  },
+  "frontend": {
+    "mix_target_snr_db": 5,
+    "mix_measured_snr_db": 5.0,
+    "aec_echo_return_loss_enhancement_db": 16.3,
+    "beamform_single_mic_snr_db": -5.03,
+    "beamform_4mic_snr_db": 0.61,
+    "vad_spans_s": [
+      [
+        0.99,
+        2.52
+      ]
+    ],
+    "vad_truth_s": [
+      [
+        1.0,
+        2.5
+      ]
+    ]
+  }
+}

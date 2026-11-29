@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+checkpoints/
+results/events.jsonl
+.pytest_cache/
+.venv/
+logs/
+logs_*.txt
+*.egg-info/
+.env
+.env.*
+*.log

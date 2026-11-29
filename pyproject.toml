@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drivethru-adapt"
+version = "0.2.0"
+description = "Open-source noisy drive-thru voice ordering: adaptable ASR, domain agent, S2S arm, RL fine-tuning, stage-wise eval."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.0", "jiwer>=3.0", "rapidfuzz>=3.0", "jellyfish>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+gpu = ["torch", "transformers>=4.44", "peft>=0.12", "trl>=0.14", "datasets>=2.20", "accelerate>=0.33",
+       "soundfile>=0.12", "kokoro>=0.9", "silero-vad>=5.1", "vllm>=0.6"]
+
+[tool.setuptools.packages.find]
+include = ["dta*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

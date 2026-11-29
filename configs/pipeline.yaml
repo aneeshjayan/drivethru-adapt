@@ -1,0 +1,36 @@
+# DriveThru-Adapt inference pipeline. Every layer is {type: ..., params}; `type: none` turns a layer off.
+# Override anything from the command line:  python scripts/infer.py --audio x.wav --set frontend.denoise.oa_alpha=0.4
+# Full list of keys and defaults: dta/pipeline/config.py (DEFAULTS). Unknown keys are an error.
+
+sample_rate: 16000
+menu: configs/menu.json
+
+frontend:
+  aec:                      # removes the agent's own TTS leaking from the speaker post (needs --far)
+    type: pbfdaf            # none | nlms | pbfdaf
+    mu: 0.2
+    block: 256
+    partitions: 4           # filter length = 256 * 4 = 1024 taps (64 ms)
+    far_floor: 0.003
+    res: true               # residual echo suppressor (catches what the speaker's distortion leaves)
+  spatial:                  # 4-mic post -> one channel. Mono input passes straight through.
+    type: mvdr              # none | das | gev | mvdr
+    mask: dfn               # dfn (neural mask, linear filter) | energy_vad | oracle_vad (eval only)
+    ref_mic: 0
+    n_fft: 512
+    hop: 128
+  denoise:                  # single-channel neural enhancement; off by default: its artifacts hurt ASR
+    type: none              # none | deepfilternet | convtasnet
+    oa_alpha: 0.4           # Observation Adding, used only if a denoiser is on: y = 0.6*enhanced + 0.4*input
+    atten_lim_db: null      # deepfilternet: max suppression in dB (null = unlimited)
+
+asr:
+  type: parakeet            # parakeet (NVIDIA Parakeet-TDT-0.6B-v2, ONNX) | whisper
+  model: nemo-parakeet-tdt-0.6b-v2
+  quantization: null        # null | int8
+  batch_size: 8
+
+agent:
+  grounding: true           # snap misheard words to menu terms ("a low cup" -> "elote cup")
+  extractor: rule           # rule | llm (vLLM server at llm_url)
+  max_failures: 2

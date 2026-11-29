@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+jiwer>=3.0
+rapidfuzz>=3.0
+jellyfish>=1.0
+pytest>=8.0
